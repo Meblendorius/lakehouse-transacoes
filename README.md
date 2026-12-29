@@ -29,6 +29,7 @@ versionadas.
 
 ```
 data/synthetic/      dados sintéticos de exemplo
+src/synthetic/       gerador dos dados sintéticos
 src/ingestion/       carga para a bronze
 src/bronze/          tabelas brutas
 src/silver/          limpeza, SCD2, regras de qualidade

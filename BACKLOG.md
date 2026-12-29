@@ -9,7 +9,7 @@ Cada item tem um dono:
 ## Fundação
 
 - [x] [Claude] Estrutura de pastas e README inicial
-- [ ] [Claude] Gerador de dados sintéticos de transações, contas e clientes
+- [x] [Claude] Gerador de dados sintéticos de transações, contas e clientes (src/synthetic/gerador.py)
 - [ ] [Claude] Configuração de testes (pytest) e primeiro teste de exemplo
 - [ ] [Claude] Pipeline de CI no GitHub Actions rodando os testes
 - [ ] [Claude] Terraform básico (bucket e dataset/catálogo)
