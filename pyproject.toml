@@ -1,0 +1,10 @@
+[project]
+name = "lakehouse-transacoes"
+version = "0.1.0"
+description = "Lakehouse de transações financeiras (projeto de portfólio)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

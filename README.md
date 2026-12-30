@@ -40,6 +40,14 @@ docs/                diagramas e decisões (trade-offs, custo)
 .github/workflows/   CI
 ```
 
+## Como rodar
+
+```
+pip install -r requirements-dev.txt
+python src/synthetic/gerador.py   # gera os CSVs em data/synthetic/
+pytest                            # roda os testes
+```
+
 ## Status
 
 Estrutura inicial. Próximos passos no [BACKLOG.md](BACKLOG.md).
