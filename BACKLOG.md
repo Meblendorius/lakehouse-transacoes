@@ -11,7 +11,7 @@ Cada item tem um dono:
 - [x] [Claude] Estrutura de pastas e README inicial
 - [x] [Claude] Gerador de dados sintéticos de transações, contas e clientes (src/synthetic/gerador.py)
 - [x] [Claude] Configuração de testes (pytest) e primeiro teste de exemplo (tests/test_gerador.py)
-- [ ] [Claude] Pipeline de CI no GitHub Actions rodando os testes
+- [x] [Claude] Pipeline de CI no GitHub Actions rodando os testes (.github/workflows/testes.yml)
 - [ ] [Claude] Terraform básico (bucket e dataset/catálogo)
 
 ## Modelagem
