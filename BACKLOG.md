@@ -27,5 +27,5 @@ Cada item tem um dono:
 
 ## Documentação
 
-- [ ] [Claude] Diagrama da arquitetura em docs/
+- [x] [Claude] Diagrama da arquitetura em docs/ (docs/arquitetura.md)
 - [ ] [Thiago] Registrar trade-offs e estimativa de custo em docs/

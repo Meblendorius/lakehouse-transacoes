@@ -36,7 +36,8 @@ src/silver/          limpeza, SCD2, regras de qualidade
 src/gold/            tabelas de negócio
 tests/               testes automatizados
 infra/terraform/     infraestrutura
-docs/                diagramas e decisões (trade-offs, custo)
+docs/                diagramas e decisões (ver docs/arquitetura.md)
+validacao/           validação semanal do que o Thiago deve fazer
 .github/workflows/   CI
 ```
 
